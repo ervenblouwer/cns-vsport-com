@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ervenblouwer.github.io/cns-vsport-com/sitemap.xml
